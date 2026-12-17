@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: kksctf-2020
+competition_id: kksctf
+year: 2020
+name: '#kksctf 2020'
+status: completed
+verification: verified
+dates:
+  start: '2020-12-12'
+  end: '2020-12-13'
+statistics:
+  participant_count: 116
+  challenge_count: null
+references:
+- title: CTFtime event 1112
+  url: https://ctftime.org/event/1112/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/kksctf/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

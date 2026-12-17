@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: aero-ctf-2019
+competition_id: aero-ctf
+year: 2019
+name: Aero 2019
+status: completed
+verification: verified
+dates:
+  start: '2019-03-08'
+  end: '2019-03-09'
+statistics:
+  participant_count: 24
+  challenge_count: null
+references:
+- title: CTFtime event 772
+  url: https://ctftime.org/event/772/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Aero/2019
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

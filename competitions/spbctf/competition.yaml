@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: spbctf
+name: SPbCTF
+country: RU
+organizer:
+  name: SPbCTF
+  website: null
+website: https://student.ctf.su/
+description: SPbCTF is a capture-the-flag competition organised by SPbCTF. The archive contains 2 edition(s), from 2020 to 2021.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/556/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1188
+  url: https://ctftime.org/event/1188/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1378
+  url: https://ctftime.org/event/1378/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SPbCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

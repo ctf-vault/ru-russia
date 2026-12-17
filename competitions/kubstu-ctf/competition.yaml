@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: kubstu-ctf
+name: KubSTU
+country: RU
+organizer:
+  name: Capybaras
+  website: null
+website: https://kubstu-ctf.ru/
+description: KubSTU is a capture-the-flag competition organised by Capybaras. The archive contains 2 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1499/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3177
+  url: https://ctftime.org/event/3177/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3446
+  url: https://ctftime.org/event/3446/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KubSTU
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

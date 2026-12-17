@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: kubstu-ctf-2026-v2
+competition_id: kubstu-ctf
+year: 2026
+name: KubSTU 2026 V2
+status: completed
+verification: verified
+dates:
+  start: '2026-05-01'
+  end: '2026-05-02'
+statistics:
+  participant_count: 96
+  challenge_count: null
+references:
+- title: CTFtime event 3177
+  url: https://ctftime.org/event/3177/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KubSTU/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: cybhackctf
+name: CybHackCTF
+country: RU
+organizer:
+  name: CybHackCTF
+  website: null
+website: https://event.kibhackctf.ru/
+description: CybHackCTF is a capture-the-flag competition organised by CybHackCTF. The archive contains 1 edition(s), from 2024 to 2024.
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1059/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2344
+  url: https://ctftime.org/event/2344/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CybHackCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.

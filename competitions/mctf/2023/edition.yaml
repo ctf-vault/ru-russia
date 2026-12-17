@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: mctf-2023
+competition_id: mctf
+year: 2023
+name: MCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-11-11'
+  end: '2023-11-12'
+statistics:
+  participant_count: 49
+  challenge_count: null
+references:
+- title: CTFtime event 2096
+  url: https://ctftime.org/event/2096/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MCTF/2023/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

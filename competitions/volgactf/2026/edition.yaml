@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: volgactf-2026
+competition_id: volgactf
+year: 2026
+name: VolgaCTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-03-28'
+  end: '2026-03-29'
+statistics:
+  participant_count: 97
+  challenge_count: null
+references:
+- title: CTFtime event 3045
+  url: https://ctftime.org/event/3045/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/VolgaCTF/2026/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: ugra-ctf
+edition_year: 2025
+division_id: null
+name: Qualifiers
+original_name: 2025 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2025-03-08'
+  end: '2025-03-09'
+statistics:
+  challenge_count: 15
+  participant_count: 39
+references:
+- title: CTFtime event 2693
+  url: https://ctftime.org/event/2693/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Ugra/2025/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

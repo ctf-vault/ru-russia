@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: ugra-ctf
+name: Ugra
+country: RU
+organizer:
+  name: '[team Team]'
+  website: null
+website: https://2025.ugractf.ru/quals
+description: Ugra is a capture-the-flag competition organised by [team Team]. The archive contains 2 edition(s), from 2024 to 2025.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/457/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2241
+  url: https://ctftime.org/event/2241/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2693
+  url: https://ctftime.org/event/2693/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Ugra
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.

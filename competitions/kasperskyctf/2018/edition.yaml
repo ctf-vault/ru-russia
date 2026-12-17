@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: kasperskyctf-2018
+competition_id: kasperskyctf
+year: 2018
+name: Kaspersky 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-11-23'
+  end: '2018-11-24'
+statistics:
+  participant_count: 168
+  challenge_count: null
+references:
+- title: CTFtime event 701
+  url: https://ctftime.org/event/701/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KasperskyCTF/2018
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

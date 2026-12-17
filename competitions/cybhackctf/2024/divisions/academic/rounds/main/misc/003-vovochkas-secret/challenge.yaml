@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: cybhackctf-2024-academic-main-misc-003
+name: Vovochkas_secret
+slug: 003-vovochkas-secret
+original_name: Vovochkas_secret
+competition_id: cybhackctf
+edition_year: 2024
+division_id: academic
+round_id: main
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/CybHackCTF/2024/misc/Vovochkas_secret
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

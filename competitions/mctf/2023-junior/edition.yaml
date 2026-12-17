@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: mctf-2023-junior
+competition_id: mctf
+year: 2023
+name: MCTF 2023 JUNIOR
+status: unknown
+verification: needs_scope_review
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 2095
+  url: https://ctftime.org/event/2095/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MCTF/2023-Junior/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

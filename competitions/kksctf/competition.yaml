@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: kksctf
+name: '#kksctf'
+country: RU
+organizer:
+  name: kks
+  website: https://mirea.ru/
+website: https://open.kksctf.ru/
+description: '#kksctf is a capture-the-flag competition organised by kks. The archive contains 2 edition(s), from 2019 to 2020.'
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/357/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 874
+  url: https://ctftime.org/event/874/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1112
+  url: https://ctftime.org/event/1112/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/kksctf
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

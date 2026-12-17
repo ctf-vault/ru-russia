@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: ugra-ctf-2024-qualification-programming-001
+name: If_a_tree_falls_in_a_forest
+slug: 001-if-a-tree-falls-in-a-forest
+original_name: If_a_tree_falls_in_a_forest
+competition_id: ugra-ctf
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: programming
+original_category: ppc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/Ugra/2024/Quals/ppc/If_a_tree_falls_in_a_forest
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

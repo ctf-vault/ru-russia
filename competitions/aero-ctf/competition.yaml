@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: aero-ctf
+name: Aero
+country: RU
+organizer:
+  name: AeroCTF_devteam
+  website: null
+website: https://aero.baby/
+description: Aero is a capture-the-flag competition organised by AeroCTF_devteam. The archive contains 3 edition(s), from 2019 to 2022.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/298/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 772
+  url: https://ctftime.org/event/772/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1224
+  url: https://ctftime.org/event/1224/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1659
+  url: https://ctftime.org/event/1659/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Aero
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

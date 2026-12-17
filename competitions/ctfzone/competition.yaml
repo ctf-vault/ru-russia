@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: ctfzone
+name: CTFZone
+country: RU
+organizer:
+  name: BIZone
+  website: null
+website: https://board.ctfz.zone/
+description: CTFZone is a capture-the-flag competition organised by BIZone. The archive contains 4 edition(s), from 2018 to 2025.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/201/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 632
+  url: https://ctftime.org/event/632/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1955
+  url: https://ctftime.org/event/1955/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2408
+  url: https://ctftime.org/event/2408/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2839
+  url: https://ctftime.org/event/2839/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CTFZone
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

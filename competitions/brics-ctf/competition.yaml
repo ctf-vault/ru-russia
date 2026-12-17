@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: brics-ctf
+name: BRICS+
+country: RU
+organizer:
+  name: ITMO FSIT
+  website: https://en.itmo.ru/
+website: https://brics-ctf.com/
+description: BRICS+ is a capture-the-flag competition organised by ITMO FSIT. The archive contains 2 edition(s), from 2023 to 2024.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/986/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2103
+  url: https://ctftime.org/event/2103/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2389
+  url: https://ctftime.org/event/2389/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BRICS+
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

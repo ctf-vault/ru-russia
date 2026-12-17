@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: volgactf-2020
+competition_id: volgactf
+year: 2020
+name: VolgaCTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-03-27'
+  end: '2020-03-29'
+statistics:
+  participant_count: 259
+  challenge_count: null
+references:
+- title: CTFtime event 933
+  url: https://ctftime.org/event/933/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/VolgaCTF/2020/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

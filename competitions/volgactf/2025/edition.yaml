@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: volgactf-2025
+competition_id: volgactf
+year: 2025
+name: VolgaCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-03-29'
+  end: '2025-03-30'
+statistics:
+  participant_count: 68
+  challenge_count: null
+references:
+- title: CTFtime event 2676
+  url: https://ctftime.org/event/2676/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/VolgaCTF/2025/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

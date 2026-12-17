@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: mctf
+name: MCTF
+country: RU
+organizer:
+  name: BinaryBears
+  website: http://mtuci.ru/
+website: https://mctf.mtuci.ru/
+description: MCTF is a capture-the-flag competition organised by BinaryBears. The archive contains 7 edition(s), from 2020 to 2025.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/164/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1138
+  url: https://ctftime.org/event/1138/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1439
+  url: https://ctftime.org/event/1439/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1784
+  url: https://ctftime.org/event/1784/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2095
+  url: https://ctftime.org/event/2095/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2096
+  url: https://ctftime.org/event/2096/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2534
+  url: https://ctftime.org/event/2534/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2995
+  url: https://ctftime.org/event/2995/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

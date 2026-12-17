@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: cybrics-ctf
+name: CyBRICS
+country: RU
+organizer:
+  name: SPbCTF
+  website: null
+website: https://cybrics.net/
+description: CyBRICS is a capture-the-flag competition organised by SPbCTF. The archive contains 2 edition(s), from 2020 to 2021.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/334/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1012
+  url: https://ctftime.org/event/1012/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1306
+  url: https://ctftime.org/event/1306/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyBRICS
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: mctf
+edition_year: 2023
+division_id: null
+name: Qualifiers
+original_name: 2023-Junior Quals
+sequence: 1
+type: qualification
+delivery: unknown
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: 19
+  participant_count: null
+references:
+- title: CTFtime event 2095
+  url: https://ctftime.org/event/2095/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MCTF/2023-Junior/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: needs_scope_review
+notes: null

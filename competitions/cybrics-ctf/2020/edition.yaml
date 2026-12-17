@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: cybrics-ctf-2020
+competition_id: cybrics-ctf
+year: 2020
+name: CyBRICS 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-07-25'
+  end: '2020-07-26'
+statistics:
+  participant_count: 151
+  challenge_count: null
+references:
+- title: CTFtime event 1012
+  url: https://ctftime.org/event/1012/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyBRICS/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: redshift-eclipse2-ctf-2024
+competition_id: redshift-eclipse2-ctf
+year: 2024
+name: RedShift.Eclipse2 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-11-03'
+  end: '2024-11-04'
+statistics:
+  participant_count: 28
+  challenge_count: null
+references:
+- title: CTFtime event 2541
+  url: https://ctftime.org/event/2541/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RedShift.Eclipse2/2024/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

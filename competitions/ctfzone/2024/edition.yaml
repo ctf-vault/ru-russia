@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: ctfzone-2024
+competition_id: ctfzone
+year: 2024
+name: CTFZone 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-08-10'
+  end: '2024-08-11'
+statistics:
+  participant_count: 242
+  challenge_count: null
+references:
+- title: CTFtime event 2408
+  url: https://ctftime.org/event/2408/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CTFZone/2024/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

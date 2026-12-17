@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: taipanbyte-ctf-2026
+competition_id: taipanbyte-ctf
+year: 2026
+name: TaipanByte 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-02-14'
+  end: '2026-02-15'
+statistics:
+  participant_count: 82
+  challenge_count: null
+references:
+- title: CTFtime event 3086
+  url: https://ctftime.org/event/3086/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TaipanByte/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

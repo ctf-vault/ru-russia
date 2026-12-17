@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: sas-ctf-2025
+competition_id: sas-ctf
+year: 2025
+name: SAS 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-05-24'
+  end: '2025-05-25'
+statistics:
+  participant_count: 108
+  challenge_count: null
+references:
+- title: CTFtime event 2636
+  url: https://ctftime.org/event/2636/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SAS/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
